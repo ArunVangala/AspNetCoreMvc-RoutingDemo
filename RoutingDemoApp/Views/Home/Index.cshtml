@@ -1,0 +1,13 @@
+﻿@{
+    ViewData["Title"] = "Home";
+}
+
+<h2>Routing Demo Home</h2>
+
+<ul>
+    <li><a asp-controller="Home" asp-action="About">About Us</a></li>
+    <li><a asp-controller="Products" asp-action="Details" asp-route-id="5">Product #5</a></li>
+    <li><a asp-route="blog" asp-route-year="2024" asp-route-month="9" asp-route-slug="first-post">Blog Post</a></li>
+    <li><a asp-route="shop" asp-route-category="electronics" asp-route-id="10">Shop Electronics</a></li>
+    <li><a asp-area="Admin" asp-controller="Home" asp-action="Index">Go to Admin Area</a></li>
+</ul>
